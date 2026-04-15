@@ -1,0 +1,116 @@
+admin: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDM0ZmIzNjBmOWNjNWM5ZGMxZTkxZCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NTQ1NjIxNSwiZXhwIjoxNzc1NTQyNjE1fQ.hdT9kRrrqnMgoY1RNaXBv_xKtw7yybVEWVU5sT1NrrI
+faculty: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTQwMTcxMTJlNjFjY2U1NTVkNzQ3NSIsInJvbGUiOiJmYWN1bHR5IiwiaWF0IjoxNzc1NDU5NDkxLCJleHAiOjE3NzU1NDU4OTF9.UAV-d8InPPSFI9iTPbyxvXQfH9ckQS7rMQRpbc_VYwA
+estate user: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTQwOWMzOGQyNGY5ZTlhZjk5YTA3ZiIsInJvbGUiOiJlc3RhdGUiLCJpYXQiOjE3NzU0NjIwNjUsImV4cCI6MTc3NTU0ODQ2NX0.T3esHURSPdbpHDj7usGb70Z8_A4_r6j1Mby_9dHQQDE
+lab tech: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTQwZmY1NmMwNWRkMmMwMjA0ODNiNiIsInJvbGUiOiJsYWIiLCJpYXQiOjE3NzU0NjUwOTAsImV4cCI6MTc3NTU1MTQ5MH0.ckBgmiOB78Enub83wkDinExjBqY5rNI6aRYXVl8ybl8
+cr : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTQxYjkwZDIwODA3YTk2YjM0N2U3NSIsInJvbGUiOiJjciIsImlhdCI6MTc3NTU0MDYzMywiZXhwIjoxNzc1NjI3MDMzfQ.LEt08kjuJiA_ZGKpVcAenoJX2HtAaDx45lj9KoQrAHQ
+student: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDQ4NmI2MjhmNDBmZmFlYmJlMWM5MiIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzc1NTM1ODMxLCJleHAiOjE3NzU2MjIyMzF9.0PPEo7BL4VTQjX9RBQDl84EQlPvPsWv5EK47wcoYOQA
+vyasa hall id: 69a4041a442e12434c4295b6
+{
+        "_id": "69a4041a442e12434c4295b6",
+        "name": "Vyasa hall",
+        "building": "E Block",
+        "capacity": 60,
+        "createdAt": "2026-03-01T09:17:14.291Z",
+        "updatedAt": "2026-03-01T09:17:14.291Z",
+        "__v": 0
+    }
+
+"lab": {
+        "name": "AI Lab",
+        "building": "E Block",
+        "capacity": 80,
+        "_id": "69a40fbb6c05dd2c020483b3",
+        "createdAt": "2026-03-01T10:06:51.830Z",
+        "updatedAt": "2026-03-01T10:06:51.830Z",
+        "__v": 0
+    }
+
+"message": "Lab booking request submitted",
+    "booking": {
+        "lab": "69a40fbb6c05dd2c020483b3",
+        "faculty": "69a4017112e61cce555d7475",
+        "date": "2026-03-03",
+        "startTime": "09:00",
+        "endTime": "11:00",
+        "purpose": "ML Practical",
+        "status": "pending",
+        "_id": "69a410936c05dd2c020483bb",
+        "createdAt": "2026-03-01T10:10:27.787Z",
+        "updatedAt": "2026-03-01T10:10:27.787Z",
+        "__v": 0
+    }
+
+{
+    "message": "Issue reported successfully",
+    "issue": {
+        "reportedBy": "69a41b90d20807a96b347e75",
+        "locationType": "classroom",
+        "locationName": "E204",
+        "category": "projector",
+        "description": "Projector not turning on",
+        "status": "open",
+        "_id": "69a41be6d20807a96b347e78",
+        "createdAt": "2026-03-01T10:58:46.874Z",
+        "updatedAt": "2026-03-01T10:58:46.874Z",
+        "__v": 0
+    }
+}
+
+{
+    "message": "Event created successfully",
+    "event": {
+        "title": "9-Phase Tech Mission 2026",
+        "venue": "Cad Lab",
+        "agenda": "Crack the math, master the simulation, and command the machines!\n\n9-Phase Mission:\n- Webots Drone Recon: Navigate virtual skies to find hidden data nodes.\n- Python Logic: Validate encrypted ciphers to unlock the system.\n- Tinkercad & Arduino: Build the \"Hardware Heart\" to solve a physical crisis.\n- Digital Twin Robotics: Command a Robotic Arm to execute the final fix.\n\nTeam Size: 2–4 Members (Inter-disciplinary teams suggested!)",
+        "date": "2026-03-03",
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "organizedBy": "Club JIDO",
+        "registrationStatus": "available",
+        "registrationFee": 0,
+        "extraDetails": "Participation Certificate from Club JIDO\nFull-day OD Provided\n\nTotal Prize Pool: ₹10,000\n\nLimited Slots Available!\n\nForm:\nhttps://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Ys2766nA_0apLF8jAAhxZMgQvvvnebFOqTWMQwvWY_dUNlhVTlFYWlJDSElMTlpPMzVMVlBEMDhGWi4u\n\nContact:\nGhiri - 9663247453\nSivani - 8904376853",
+        "flyerImage": null,
+        "_id": "69a422029fb537a5def56398",
+        "createdAt": "2026-03-01T11:24:50.272Z",
+        "updatedAt": "2026-03-01T11:24:50.272Z",
+        "__v": 0
+    }
+}
+
+{
+    "message": "Event created successfully",
+    "event": {
+        "title": "9-Phase Tech Mission 2026 (PNG Version)",
+        "venue": "Cad Lab",
+        "agenda": "Crack the math, master the simulation, and command the machines!\\n\\n9-Phase Mission:\\n- Webots Drone Recon: Navigate virtual skies to find hidden data nodes.\\n- Python Logic: Validate encrypted ciphers to unlock the system.\\n- Tinkercad & Arduino: Build the \\\"Hardware Heart\\\" to solve a physical crisis.\\n- Digital Twin Robotics: Command a Robotic Arm to execute the final fix.\\n\\nTeam Size: 2–4 Members (Inter-disciplinary teams suggested!",
+        "date": "2026-03-03",
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "organizedBy": "Club JIDO",
+        "registrationStatus": "available",
+        "registrationFee": 0,
+        "extraDetails": "Participation Certificate from Club JIDO\\nFull-day OD Provided\\n\\nTotal Prize Pool: ₹10,000\\n\\nLimited Slots Available!\\n\\nForm:\\nhttps://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Ys2766nA_0apLF8jAAhxZMgQvvvnebFOqTWMQwvWY_dUNlhVTlFYWlJDSElMTlpPMzVMVlBEMDhGWi4u\\n\\nContact:\\nGhiri - 9663247453\\nSivani - 8904376853",
+        "flyerImage": "1772365165022.png",
+        "_id": "69a4256d9fb537a5def5639b",
+        "createdAt": "2026-03-01T11:39:25.037Z",
+        "updatedAt": "2026-03-01T11:39:25.037Z",
+        "__v": 0
+    }
+}
+
+
+{
+    "message": "Issue reported successfully",
+    "issue": {
+        "reportedBy": "69a4017112e61cce555d7475",
+        "locationType": "classroom",
+        "locationName": "E204",
+        "category": "projector",
+        "description": "Projector flickering during presentation",
+        "status": "open",
+        "_id": "69a47034f0b6d313d2d635a8",
+        "createdAt": "2026-03-01T16:58:28.782Z",
+        "updatedAt": "2026-03-01T16:58:28.782Z",
+        "__v": 0
+    }
+}
