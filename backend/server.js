@@ -15,7 +15,7 @@ const eventRoutes = require("./routes/eventRoutes");
 const notificationRoutes = require("./routes/notificationRoutes");
 
 dotenv.config({ path: __dirname + "/.env" });
-connectDB();
+connectDB().then(() => require("./utils/autoSeed")());
 
 const app = express();
 
@@ -53,7 +53,7 @@ app.use(cors());
 app.use(express.json());
 
 // STATIC FILES (for uploads)
-app.use("/uploads", express.static("uploads"));
+app.use("/uploads", express.static(require("path").join(__dirname, "uploads")));
 
 // ROUTES
 app.use("/api/auth", authRoutes);
@@ -64,8 +64,8 @@ app.use("/api/issues", issueRoutes);
 app.use("/api/events", eventRoutes);
 app.use("/api/notifications", notificationRoutes);
 
-// ROOT
-app.get("/", (req, res) => {
+// HEALTH CHECK
+app.get("/api/health", (req, res) => {
   res.send("Campus Management API Running");
 });
 
@@ -81,6 +81,17 @@ app.get("/api/protected", protect, (req, res) => {
 app.get("/api/admin-only", protect, authorize("admin"), (req, res) => {
   res.json({ message: "Welcome Admin" });
 });
+
+// SERVE BUILT FRONTEND (production)
+const path = require("path");
+const fs = require("fs");
+const distPath = path.join(__dirname, "..", "frontend", "dist");
+if (fs.existsSync(distPath)) {
+  app.use(express.static(distPath));
+  app.get(/^\/(?!api\/|uploads\/|socket\.io\/).*/, (req, res) => {
+    res.sendFile(path.join(distPath, "index.html"));
+  });
+}
 
 // 🔥 USE server.listen (NOT app.listen)
 const PORT = process.env.PORT || 5000;

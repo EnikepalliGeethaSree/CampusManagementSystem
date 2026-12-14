@@ -2,7 +2,7 @@ import { io } from "socket.io-client";
 
 // The endpoint provided by the user is locally localhost:5173 or the backend port. 
 // Using a relative or standard backend port fallback if not served from same origin.
-const SOCKET_URL = "http://localhost:5000";
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || window.location.origin;
 
 class SocketService {
   constructor() {
